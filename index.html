@@ -172,55 +172,28 @@
                 </div>
             </div>
 
-            <!-- PREVIEW INTERATIVO DO PAINEL GNOTH -->
+            <!-- RESUMO DO PRODUTO -->
             <div class="lg:col-span-5">
-                <div class="card-plum p-6 sm:p-8 rounded-3xl border border-[#32283D] space-y-5 relative overflow-hidden">
-                    <div class="flex items-center justify-between border-b border-[#2E2538] pb-4">
-                        <div class="flex items-center gap-3">
-                            <div class="w-9 h-9 rounded-xl bg-[#2B2138] border border-[#3F3152] flex items-center justify-center text-xs font-bold text-[#D8B4FE]">
-                                HC
-                            </div>
-                            <div>
-                                <p class="text-xs font-bold text-white leading-tight">Dra. Helena Costa</p>
-                                <p class="text-[10px] text-[#9C8EAD]">CRP 06/123456 · Psicologia Clínica</p>
-                            </div>
+                <div class="bg-white border subtle-border rounded-3xl p-6 sm:p-8">
+                    <h2 class="font-serif text-2xl font-semibold text-[#1D1724]">Seu consultório em um só lugar</h2>
+                    <dl class="mt-6 divide-y divide-[#E6E1D6]">
+                        <div class="py-4 first:pt-0">
+                            <dt class="text-sm font-bold text-[#1D1724]">Agenda</dt>
+                            <dd class="text-sm text-[#5C5366] leading-relaxed mt-1">Sessões recorrentes e horários organizados por profissional.</dd>
                         </div>
-                        <span class="px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-[10px] font-semibold">● Ao vivo</span>
-                    </div>
-
-                    <!-- Mini KPIs Simulando o Painel Real -->
-                    <div class="grid grid-cols-2 gap-3">
-                        <div class="p-3.5 rounded-2xl bg-[#141019] border border-[#2E2538]">
-                            <span class="text-[10px] uppercase tracking-wider text-[#9C8EAD] font-bold">Recebido no Mês</span>
-                            <p class="font-serif text-xl font-bold text-emerald-400 mt-1">R$ 6.450,00</p>
-                            <span class="text-[10px] text-purple-300 mt-0.5 block">🏛️ 100% Receita Saúde OK</span>
+                        <div class="py-4">
+                            <dt class="text-sm font-bold text-[#1D1724]">Prontuário</dt>
+                            <dd class="text-sm text-[#5C5366] leading-relaxed mt-1">Evoluções em ordem cronológica, com busca e exportação em PDF.</dd>
                         </div>
-                        <div class="p-3.5 rounded-2xl bg-[#141019] border border-[#2E2538]">
-                            <span class="text-[10px] uppercase tracking-wider text-[#9C8EAD] font-bold">Triagens da Bio</span>
-                            <p class="font-serif text-xl font-bold text-amber-300 mt-1">3 novas</p>
-                            <span class="text-[10px] text-[#C2ADC9] mt-0.5 block">🔔 Recebidas sem F5</span>
+                        <div class="py-4">
+                            <dt class="text-sm font-bold text-[#1D1724]">Cobranças e Receita Saúde</dt>
+                            <dd class="text-sm text-[#5C5366] leading-relaxed mt-1">Pagamentos registrados e arquivo .CSV para importar no Carnê-Leão Web.</dd>
                         </div>
-                    </div>
-
-                    <!-- Simulação de Prontuário por Voz + Receita Saúde -->
-                    <div class="p-4 rounded-2xl bg-[#141019] border border-[#2E2538] space-y-2.5 text-xs">
-                        <div class="flex items-center justify-between">
-                            <span class="font-bold text-[#F3EEF6]">🎙️ Evolução Clínica #14</span>
-                            <span class="px-2 py-0.5 rounded bg-[#2B2138] text-[#D8B4FE] text-[10px] font-semibold">Res. CFP 01/2009</span>
+                        <div class="py-4 last:pb-0">
+                            <dt class="text-sm font-bold text-[#1D1724]">Página profissional</dt>
+                            <dd class="text-sm text-[#5C5366] leading-relaxed mt-1">Um endereço próprio para apresentar seu trabalho e receber triagens.</dd>
                         </div>
-                        <p class="text-[11px] text-[#9C8EAD] leading-relaxed">
-                            Registro cronológico imutável com busca instantânea por palavra-chave e exportação seletiva em PDF.
-                        </p>
-                    </div>
-
-                    <div class="space-y-3 pt-1">
-                        <a href="/cadastro" class="block w-full py-3.5 btn-sage rounded-xl text-center text-xs font-bold shadow-md">
-                            Criar minha conta gratuita (7 dias)
-                        </a>
-                        <p class="text-[11px] text-center text-[#9C8EAD]">
-                            Já possui cadastro? <a href="/dashboard" class="text-white font-semibold underline">Entrar no painel</a>
-                        </p>
-                    </div>
+                    </dl>
                 </div>
             </div>
         </div>
@@ -463,47 +436,41 @@
 
     <!-- SEÇÃO: DEPOIMENTOS -->
     <section id="depoimentos" class="py-20 max-w-6xl mx-auto px-6">
-        <div class="max-w-2xl space-y-3 mb-10">
-            <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-[#6E568A]">Produto novo</span>
+        <div class="flex flex-wrap items-end justify-between gap-3 mb-10">
             <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-[#1D1724] leading-tight">
                 Primeiras impressões de quem testou
             </h2>
-            <p class="text-sm text-[#5C5366] leading-relaxed">
-                A Gnoth ainda está no começo. Estes espaços serão preenchidos com depoimentos reais, publicados com a autorização de cada pessoa.
-            </p>
+            <span class="text-xs font-semibold text-[#6E6578]">Arraste para ver mais →</span>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div id="depoimentosTrack" class="testimonials-track flex gap-5 overflow-x-auto snap-x snap-mandatory pb-4 cursor-grab select-none" tabindex="0" aria-label="Depoimentos. Arraste para o lado para ver mais.">
                 <!-- TODO: substituir pelo depoimento real de Alexia Sturaro, com autorização. -->
-                <figure class="bg-white border subtle-border rounded-2xl p-6 flex flex-col gap-5">
+                <figure class="bg-white border subtle-border rounded-2xl p-6 flex flex-col gap-5 shrink-0 snap-start w-[85%] sm:w-[420px]">
                     <blockquote class="text-sm leading-relaxed text-[#3A3145]">
                         Depoimento a preencher.
                     </blockquote>
                     <figcaption class="mt-auto">
                         <span class="block text-sm font-bold text-[#1D1724]">Alexia Sturaro</span>
-                        <span class="block text-xs text-[#6E6578] mt-0.5">Função ou relação com o produto a preencher</span>
                     </figcaption>
                 </figure>
 
                 <!-- TODO: substituir pelo depoimento real de Gabriel Rodrigo, com autorização. -->
-                <figure class="bg-white border subtle-border rounded-2xl p-6 flex flex-col gap-5">
+                <figure class="bg-white border subtle-border rounded-2xl p-6 flex flex-col gap-5 shrink-0 snap-start w-[85%] sm:w-[420px]">
                     <blockquote class="text-sm leading-relaxed text-[#3A3145]">
                         Depoimento a preencher.
                     </blockquote>
                     <figcaption class="mt-auto">
                         <span class="block text-sm font-bold text-[#1D1724]">Gabriel Rodrigo</span>
-                        <span class="block text-xs text-[#6E6578] mt-0.5">Função ou relação com o produto a preencher</span>
                     </figcaption>
                 </figure>
 
                 <!-- TODO: substituir pelo depoimento real de Victor Ribeiro, com autorização. -->
-                <figure class="bg-white border subtle-border rounded-2xl p-6 flex flex-col gap-5">
+                <figure class="bg-white border subtle-border rounded-2xl p-6 flex flex-col gap-5 shrink-0 snap-start w-[85%] sm:w-[420px]">
                     <blockquote class="text-sm leading-relaxed text-[#3A3145]">
                         Depoimento a preencher.
                     </blockquote>
                     <figcaption class="mt-auto">
                         <span class="block text-sm font-bold text-[#1D1724]">Victor Ribeiro</span>
-                        <span class="block text-xs text-[#6E6578] mt-0.5">Função ou relação com o produto a preencher</span>
                     </figcaption>
                 </figure>
         </div>
