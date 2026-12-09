@@ -30,4 +30,32 @@ window.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+    // Depoimentos: arrastar com o mouse para ver os próximos
+    const depoimentosTrack = document.getElementById('depoimentosTrack');
+    if (depoimentosTrack) {
+        let arrastando = false;
+        let inicioX = 0;
+        let inicioScroll = 0;
+
+        depoimentosTrack.addEventListener('pointerdown', (event) => {
+            if (event.pointerType !== 'mouse') return;
+            arrastando = true;
+            inicioX = event.clientX;
+            inicioScroll = depoimentosTrack.scrollLeft;
+            depoimentosTrack.classList.add('is-dragging');
+            depoimentosTrack.setPointerCapture(event.pointerId);
+        });
+
+        depoimentosTrack.addEventListener('pointermove', (event) => {
+            if (!arrastando) return;
+            depoimentosTrack.scrollLeft = inicioScroll - (event.clientX - inicioX);
+        });
+
+        const pararArrasto = () => {
+            arrastando = false;
+            depoimentosTrack.classList.remove('is-dragging');
+        };
+        depoimentosTrack.addEventListener('pointerup', pararArrasto);
+        depoimentosTrack.addEventListener('pointercancel', pararArrasto);
+    }
 });
